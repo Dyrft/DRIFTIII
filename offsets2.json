@@ -8,7 +8,7 @@
   "AttributeToNext": "0x58",
   "AttributeToValue": "0x18",
   "AutoJumpEnabled": "0x1dd",
-  "BeamBrightness": "0x188", # these offsets are from imtheo btw.
+  "BeamBrightness": "0x188", 
   "BeamColor": "0x118",
   "BeamLightEmission": "0x194",
   "BeamLightInfuence": "0x198",
